@@ -29,8 +29,8 @@ else
     exit -1
 fi
 
-libfilezilla_version=0.57.0
-filezilla_version=3.71.1
+libfilezilla_version=0.60.1
+filezilla_version=3.72.1
 filezilla_path=$PWD/filezilla-windows-$arch
 gnutls_ver=3.8.13
 gnutls_ver_main="${gnutls_ver%.*}"
@@ -38,7 +38,7 @@ nettle_ver=nettle_4.0_release_20260205
 gmp_ver=6.3.0
 idn2_ver=2.3.8
 unistring_ver=1.4.2
-fzssh_version=1.4.0
+fzssh_version=1.5.2
 wxwidgets_version=3.2.11
 
 export PATH=$llvm_dir/bin:$PATH
@@ -178,4 +178,4 @@ cp ${prefix}/bin/wxmsw32u_xrc_gcc_custom.dll .
 $TARGET-strip *.dll
 $TARGET-strip *.exe
 cd ..
-7z a FileZilla-${filezilla_version}.zip FileZilla-${filezilla_version}
+7z a FileZilla-${filezilla_version}-${arch}.zip FileZilla-${filezilla_version}
